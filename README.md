@@ -1,7 +1,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![ooohscarey](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTducTRpbm4yOXYxcHFwaDhlbWM0NTNiejNyaW1qZG5tbGVjZnlldCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/d8H8nLuiDAFEpWFzG7/giphy.gif)
 
 <p align="center">
- <img width="552" height="191" alt="a976c9dc9b9f92156e987e24d57c42da (1)" src="https://github.com/user-attachments/assets/0f6e0d7f-2b7d-4137-a211-e6e902e8d3b3" />
+<img width="600" height="270" alt="godilove it sm" src="https://github.com/user-attachments/assets/08aeea8a-f810-4ffd-befc-c0a8fd173ef7" />
 </p>
 
 
@@ -23,14 +23,3 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![3454323456](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnI5MzgyeHZxNmZvMDQ5ZXlsYWFsMDBvbmJsczAzMW9oejZtZG5sOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dco7ehLhc9fb7cfAgw/giphy.gif)
 
 
-<p align="center">
-/kill ↓
-
- 
-<p align="center">
-<img width="300" height="225" alt="iidioootots" src="https://github.com/user-attachments/assets/bf399c26-44e9-459d-b4ed-5cbaaa6fb742" />
-</p>
-
-<p align="center">
-and now i feel the urge to redo my sp
-which is awesome
