@@ -7,7 +7,7 @@
 <img width="480" height="320" alt="he hehehe mwuuahahahahahaha" src="https://github.com/user-attachments/assets/71a96289-0a46-4d3e-b941-c035d72f7903" />
 </p>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![christmas thingy with santa](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbndydGo3YXU3YnAyZHRxbHBtamdzMTQ2ZjF4M2lkb2RxNmhsaG0wdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/7tHFWuK5ikfZWJyOvt/giphy.gif)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![christmas thingy with santa](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbndydGo3YXU3YnAyZHRxbHBtamdzMTQ2ZjF4M2lkb2RxNmhsaG0wdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/7tHFWuK5ikfZWJyOvt/giphy.gif)
 
 <p align="center">
 <a href="https://kindahatethis.straw.page"> 
@@ -19,4 +19,4 @@
   <img width="113" height="113" alt="steam gifff" src="https://github.com/user-attachments/assets/21949403-d086-4fc3-864a-a1af4c667285 ">
 </a>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀ ![4567](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTV3c3c5NHdiMHRqaGFhaGhsdXZ5ODh6NHp4bHA4d3pqaDdhNnZuMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/bEwImzdqk6LESXVpeS/giphy.gif)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀ ![4567](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTV3c3c5NHdiMHRqaGFhaGhsdXZ5ODh6NHp4bHA4d3pqaDdhNnZuMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/bEwImzdqk6LESXVpeS/giphy.gif)
